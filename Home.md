@@ -1,0 +1,2 @@
+Welcome to the awesome-sysadmin wiki!
+Markdown supports two header formats. The wiki editor uses the “atx’-style headers. Simply prefix your header text with the number of # characters to specify heading depth. For example: # Header 1, ## Header 2 and
